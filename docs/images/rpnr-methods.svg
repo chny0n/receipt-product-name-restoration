@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="800" viewBox="0 0 1440 800" role="img" aria-label="정답 없이 정확도를 재는 벤치마크와 4가지 복원 방법 비교 일러스트">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001A33"/>
+      <stop offset="1" stop-color="#003764"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A3A66"/>
+      <stop offset="1" stop-color="#06284A"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <style>
+      text { font-family: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+      .lbl { font-size: 18px; font-weight: 700; letter-spacing: 3px; fill: #A8C1DC; }
+      .chip { font-size: 15px; font-weight: 700; letter-spacing: 1px; fill: #A8C1DC; }
+      .h2 { font-size: 30px; font-weight: 800; fill: #FFFFFF; }
+      .big { font-size: 26px; font-weight: 800; fill: #FF5A6E; }
+      .sub { font-size: 17px; fill: #D2E0EF; }
+      .row { font-size: 22px; font-weight: 700; fill: #EFF6FC; }
+      .tag { font-size: 16px; font-weight: 700; fill: #FF5A6E; }
+      .tag2 { font-size: 16px; font-weight: 700; fill: #A8C1DC; }
+      .note { font-size: 16px; fill: #A8C1DC; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="800" fill="url(#bg)"/>
+  <rect width="1440" height="800" fill="url(#grid)"/>
+
+  <rect x="64" y="48" width="5" height="34" rx="2" fill="#E4032E"/>
+  <text x="88" y="73" class="lbl">RPNR / METHODS</text>
+  <text x="64" y="140" font-size="48" font-weight="800" fill="#FFFFFF">4가지 방법을 같은 기준으로 재고,</text>
+  <text x="64" y="204" font-size="48" font-weight="800" fill="#FF4D63">가장 믿을 수 있는 조합을 고르고.</text>
+
+  <!-- left card -->
+  <rect x="62" y="258" width="642" height="438" rx="22" fill="url(#card)" stroke="#3F6E9E" stroke-opacity="0.8"/>
+  <rect x="88" y="284" width="250" height="38" rx="19" fill="#0E3F6E" stroke="#3F6E9E"/>
+  <text x="213" y="309" text-anchor="middle" class="chip">BENCHMARK · SAME-ERA</text>
+  <text x="90" y="366" class="h2">정답 없이 정확도 재기</text>
+
+  <rect x="90" y="394" width="184" height="96" rx="14" fill="#021F3D" stroke="#2A5580"/>
+  <text x="108" y="430" class="big">REFERENCE</text>
+  <text x="108" y="462" class="sub">2021–2025 코드</text>
+  <rect x="290" y="394" width="184" height="96" rx="14" fill="#021F3D" stroke="#2A5580"/>
+  <text x="308" y="430" class="big">TEST</text>
+  <text x="308" y="462" class="sub">코드를 가리고 채점</text>
+  <rect x="490" y="394" width="184" height="96" rx="14" fill="#021F3D" stroke="#2A5580"/>
+  <text x="508" y="430" class="big">OOV</text>
+  <text x="508" y="462" class="sub">방법과 무관한 정의</text>
+
+  <rect x="90" y="510" width="584" height="110" rx="14" fill="#06284A" stroke="#E4032E" stroke-opacity="0.8"/>
+  <rect x="112" y="532" width="112" height="32" rx="16" fill="#6A1229"/>
+  <text x="168" y="554" text-anchor="middle" font-size="15" font-weight="700" fill="#FF5A6E">평가 기준</text>
+  <text x="240" y="556" font-size="22" font-weight="700" fill="#FFFFFF">커버리지 · 정확도 분리 집계</text>
+  <text x="112" y="596" class="sub">세부 품목(detail)별 층화 추출 · OOV / non-OOV 따로 보고</text>
+
+  <text x="90" y="666" class="note">같은 시기 정확도는 실제 적용 정확도를 과대평가할 수 있음</text>
+
+  <!-- plus -->
+  <circle cx="720" cy="477" r="22" fill="#E4032E"/>
+  <text x="720" y="486" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">+</text>
+
+  <!-- right card -->
+  <rect x="736" y="258" width="642" height="438" rx="22" fill="url(#card)" stroke="#3F6E9E" stroke-opacity="0.8"/>
+  <rect x="764" y="284" width="230" height="38" rx="19" fill="#0E3F6E" stroke="#3F6E9E"/>
+  <text x="879" y="309" text-anchor="middle" class="chip">METHODS · COMPARED</text>
+  <text x="768" y="366" class="h2">4가지 복원 방법</text>
+
+  <g>
+    <rect x="776" y="390" width="566" height="60" rx="12" fill="#072C50" stroke="#2A5580"/>
+    <text x="800" y="428" class="row">① 규칙기반 매칭</text>
+    <rect x="1162" y="402" width="160" height="36" rx="18" fill="#4A1426" stroke="#E4032E"/>
+    <text x="1242" y="426" text-anchor="middle" class="tag">최종 · 1순위</text>
+
+    <rect x="776" y="462" width="566" height="60" rx="12" fill="#072C50" stroke="#2A5580"/>
+    <text x="800" y="500" class="row">② 문자열 유사도</text>
+    <rect x="1162" y="474" width="160" height="36" rx="18" fill="#4A1426" stroke="#E4032E"/>
+    <text x="1242" y="498" text-anchor="middle" class="tag">최종 · 보완</text>
+
+    <rect x="776" y="534" width="566" height="60" rx="12" fill="#072C50" stroke="#2A5580"/>
+    <text x="800" y="572" class="row">③ 문장 임베딩 최근접</text>
+    <rect x="1162" y="546" width="160" height="36" rx="18" fill="#0E3F6E" stroke="#3F6E9E"/>
+    <text x="1242" y="570" text-anchor="middle" class="tag2">참고용</text>
+
+    <rect x="776" y="606" width="566" height="60" rx="12" fill="#072C50" stroke="#2A5580"/>
+    <text x="800" y="644" class="row">④ 다항 로지스틱 회귀</text>
+    <rect x="1162" y="618" width="160" height="36" rx="18" fill="#0E3F6E" stroke="#3F6E9E"/>
+    <text x="1242" y="642" text-anchor="middle" class="tag2">비교용</text>
+  </g>
+  <text x="778" y="684" font-size="14" fill="#A8C1DC">③·④는 같은 임베딩 입력 → 결정규칙의 차이만 비교</text>
+
+  <!-- footer -->
+  <line x1="64" y1="736" x2="1376" y2="736" stroke="#2A5580"/>
+  <text x="70" y="772" font-size="17" font-weight="700" letter-spacing="2.5" fill="#FF5A6E">CURRENT SCOPE</text>
+  <text x="290" y="772" font-size="20" font-weight="700" fill="#EFF6FC">코드 공개 · 데이터 비공개</text>
+  <text x="1370" y="772" text-anchor="end" font-size="16" font-weight="700" letter-spacing="2" fill="#7290B3">PYTHON · ONNX RUNTIME</text>
+</svg>
